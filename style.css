@@ -1,0 +1,15 @@
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.todo{
+    background-color:antiquewhite;
+    border-radius: 10px;
+    border-color: black;
+    border:1px solid;
+    padding: 20px;
+    
+    
+}
