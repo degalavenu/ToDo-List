@@ -34,10 +34,13 @@ display();
 
 
 function deleteTask(index){
-    confirm("Want to delete task??");
+    let result=confirm("Want to delete task??");
+    if(result){
+
+    
  arr.splice(index,1);
  display();
- 
+}
 }
 function editTask(index){
     let task=prompt("enter task");
@@ -59,7 +62,6 @@ function addTask(){
      }
      arr.push(task);
      display();
-
 }
 
 
